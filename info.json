@@ -1,0 +1,10 @@
+{
+  "name": "cargo-mass",
+  "version": "0.0.1",
+  "title": "Cargo Mass",
+  "author": "drew",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1", "space-age >= 2.1"],
+  "description": "Space platform hub add their weight to the platform's mass.",
+  "space_travel_required": true
+}
